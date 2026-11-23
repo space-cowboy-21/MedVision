@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+#virtual enviornment
+.venv/
+venv/
+
+#Datasets and medical images
+data/
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.dcm
